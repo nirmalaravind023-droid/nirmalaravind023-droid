@@ -1,34 +1,28 @@
-Hi, I'm Nirmal
+# Hi, I'm Nirmal
 
-I'm a software developer interested in backend development, open source and building applications that are useful in practice.
+I'm a Software Development Intern at Energxiq, working mainly on backend development for solar energy applications. My work involves Python APIs, PostgreSQL, functional testing and automation.
 
-I mainly work with Python, Django, FastAPI and PostgreSQL. I've also worked with Java, Spring Boot, Angular and React.
+Outside work, I build applications with Django and FastAPI. I've also worked with Java, Spring Boot, Angular and React.
 
-Projects
+## Personal projects
 
-- "Learning Management System" (https://github.com/nirmalaravind023-droid/lms) — A Django application for managing courses, assessments, learner progress and communication.
-- "AI Workflow Orchestrator" (https://github.com/nirmalaravind023-droid/ai-workflow-orchestrator) — A FastAPI backend for asynchronous AI workflow processing using Redis and Celery.
-- "E-Commerce Microservices" (https://github.com/nirmalaravind023-droid/e-commerce-microservices) — Exploring distributed applications using FastAPI, NestJS, Docker and Kubernetes.
-- "StayNear" (https://github.com/nirmalaravind023-droid/Pgmanagement) — A location-based rental discovery application built with Spring Boot and React.
+- [Learning Management System](https://github.com/nirmalaravind023-droid/lms) — Django application for courses, assessments, learner progress and messaging.
+- [AI Workflow Orchestrator](https://github.com/nirmalaravind023-droid/ai-workflow-orchestrator) — FastAPI backend for asynchronous AI jobs using Redis and Celery.
+- [E-commerce Microservices](https://github.com/nirmalaravind023-droid/e-commerce-microservices) — Exploring distributed applications with FastAPI, NestJS, Docker and Kubernetes.
+- [StayNear](https://github.com/nirmalaravind023-droid/Pgmanagement) — Location-based rental discovery application using Spring Boot and React.
 
-Open source
+## Open source
 
-I've been exploring existing codebases and working on fixes and regression tests in projects such as Streamlit, Dagster and drawDB.
+I've been exploring the Streamlit, Dagster and drawDB codebases, working on fixes and regression tests. I'm interested in understanding how existing applications are maintained and tested.
 
-Working with larger codebases has helped me understand how software is maintained beyond the initial development stage.
+## What I'm working on
 
-Currently working on
+- Backend APIs, database design and authorization
+- Functional testing with Playwright
+- Python automation and software for solar energy applications
 
-- Backend architecture and API development
-- Database design and application security
-- Automated testing
-- Solar energy applications and digital twins
-- Weather forecasting and geospatial visualization
+## Tools I use
 
-Technologies
+Python, Django, Flask, FastAPI, PostgreSQL, Git, Playwright, Docker and Redis. I've also worked with TypeScript, Angular, React, Java and Spring Boot.
 
-Python, Django, FastAPI, PostgreSQL, Java, Spring Boot, Angular, React, Redis, Docker and Git.
-
-Connect
-
-"LinkedIn" (https://www.linkedin.com/in/nirmal-aravind)
+[LinkedIn](https://www.linkedin.com/in/nirmal-aravind)
